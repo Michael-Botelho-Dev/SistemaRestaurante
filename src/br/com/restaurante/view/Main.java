@@ -12,6 +12,7 @@ public class Main {
         System.out.print(", é composta por " + bebida.getIngredientes());
         System.out.print(", custa R$" + bebida.getPreco());
         System.out.print(" e seu tamanho é de " + bebida.getQuantidade() + "ml");
+        System.out.println(bebida.getResumo());
 
         PratoQuente prato = new PratoQuente();
         prato.setNome("Omelete");
@@ -23,6 +24,7 @@ public class Main {
         System.out.println(", é composto por " + prato.getIngredientes());
         System.out.println(", custa R$" + prato.getPreco());
         System.out.println(", e serve "+ prato.getServe() + " pessoas");
+        System.out.println(prato.getResumo());
 
     }
 
