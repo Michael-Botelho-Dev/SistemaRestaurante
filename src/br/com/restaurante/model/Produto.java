@@ -1,6 +1,6 @@
 package br.com.restaurante.model;
 
-public class Produto {
+public abstract class Produto {
 
     private String nome;
 
@@ -16,6 +16,8 @@ public class Produto {
         this.ingredientes = ingredientes;
         this.preco = preco;
     }
+
+    public abstract String getResumo();
 
     public String getNome() {
         return nome;
