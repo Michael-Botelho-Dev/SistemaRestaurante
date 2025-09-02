@@ -6,6 +6,12 @@ public class Bebida extends Produto {
 
     public Bebida(){super();}
 
+    @Override
+    public String getResumo() {
+        return "Nome: " + this.getNome() + "\nIngredientes: " + this.getIngredientes() + "\nPreco: " + this.getPreco() +
+                "\nQuantidade: " + this.getQuantidade() + "ml";
+    }
+
     public Bebida(String nome, String ingredientes, double preco, int quantidade){
         super(nome, ingredientes, preco);
         this.quantidade = quantidade;
